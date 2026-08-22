@@ -1,0 +1,16 @@
+# Python bytecode / compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Streamlit local settings
+.streamlit/
+
+# OS specific files
+.DS_Store
+Thumbs.db
